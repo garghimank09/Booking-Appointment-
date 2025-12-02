@@ -1,0 +1,196 @@
+# 🩺 AI Doctor Appointment Bot  
+### (Voice + Text • English/Hindi • Google Calendar Integration • Patient Database)
+
+This is an **AI-powered Doctor Appointment Booking Assistant** that supports:
+
+✔ Voice Commands  
+✔ Text Commands  
+✔ Multi-language (English + Hindi)  
+✔ Google Calendar Integration  
+✔ Patient Registration & Database  
+✔ Appointment History  
+✔ AI Intent Classification (Machine Learning)  
+✔ Automatic Google Calendar Event Creation  
+
+---
+
+# 🚀 Features
+
+### **✔ Appointment Booking**
+Books doctor appointments and automatically adds them to **Google Calendar**.
+
+### **✔ Patient Registration**
+Stores patient details:  
+Name, phone, email, age, gender, city.
+
+### **✔ Appointment History**
+Shows all past appointments for a patient.
+
+### **✔ Voice / Text Input**
+User can choose:
+- 1 → Voice Input  
+- 2 → Text Input  
+
+### **✔ Google Calendar Integration**
+Automatic:
+- event creation  
+- reminders  
+- appointment links  
+
+### **✔ AI/ML Powered**
+Uses Naive Bayes model for:
+- intent classification  
+- smart understanding of commands  
+
+---
+
+
+---
+
+# 📦 Installation Guide
+
+Follow these steps EXACTLY:
+
+---
+
+## ✅ **Step 1 — Install Python**
+
+Install Python 3.10 or 3.11  
+Download → https://www.python.org/downloads/
+
+---
+
+## ✅ **Step 2 — Install Dependencies**
+
+Open terminal inside your project folder:
+
+
+---
+
+## ✅ **Step 3 — Enable Google Calendar API**
+
+This bot uses Google Calendar OAuth to store appointments.
+
+### Follow these steps:
+
+1. Go to **Google Cloud Console**  
+   https://console.cloud.google.com/
+
+2. Click **Create Project**
+
+3. Go to:  
+   **API & Services → Enable API & Services**
+
+4. Search for → **Google Calendar API**  
+   Click **Enable**
+
+5. Now go to:  
+   **API & Services → Credentials**
+
+6. Click → **Create Credentials**
+
+7. Choose → **OAuth Client ID**
+
+8. Application Type → **Desktop Application**
+
+9. Download the JSON file
+
+10. Rename it to:
+
+
+
+11. Place it inside:
+
+
+
+
+You only authenticate **once**.
+
+---
+
+# 🎤 Usage Guide
+
+When bot starts, choose language:
+
+- **1 → English**  
+- **2 → Hindi**
+
+Next choose input mode:
+
+- **1 → Voice Input**  
+- **2 → Text Input**
+
+---
+
+# 🧠 Supported Commands
+
+### 🟦 Appointment Booking
+- "Book appointment"
+- "I want to book a doctor"
+- "Schedule appointment"
+
+### 🟦 Check Availability
+- "Is doctor available?"
+- "Check availability"
+
+### 🟦 Patient Registration
+- "Register patient"
+- "Add new patient"
+
+### 🟦 Patient Details
+- "Show patient"
+- "Show patient details"
+
+### 🟦 Appointment History
+- "Show my history"
+- "My appointment history"
+
+### 🟦 Specialist Search
+- "Find cardiologist"
+- "Find skin doctor"
+
+### 🟦 Exit
+- "Bye"
+- "Exit"
+
+---
+
+# 📅 Appointment Booking Flow
+
+When a user says *"Book appointment"*:
+
+1. Bot asks for phone number  
+2. If patient exists → auto loads profile  
+3. If not → registers new patient  
+4. Asks:
+   - Doctor name  
+   - Department  
+   - Date (YYYY-MM-DD)  
+   - Start time  
+   - End time  
+5. Creates a Google Calendar event  
+6. Saves local appointment in database  
+7. Shows Google Calendar link
+
+---
+
+# 🗄 Database Used
+
+### SQLite
+
+Tables:
+
+1️⃣ **patients**  
+2️⃣ **appointments**
+
+Automatically created on first run.
+
+---
+
+# 🔧 Troubleshooting
+
+### ❌ *“Module not found”*
+Install dependencies:
+
+ 
+

@@ -1,0 +1,14 @@
+# Add your dependencies here
+speechrecognition
+pyttsx3
+googletrans==4.0.0-rc1
+nltk
+scikit-learn
+pandas
+numpy
+sqlalchemy
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+flask
+flask-cors
